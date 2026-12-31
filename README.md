@@ -2,6 +2,15 @@
 
 Connects live ERPNext data to Claude and other MCP clients: outstanding invoices, stock, products, sales reports and customer creation.
 
+## Tech Stack
+
+| Area | Tools |
+|---|---|
+| Language | Python |
+| Protocol | Model Context Protocol, FastMCP |
+| ERP | ERPNext REST API |
+| HTTP and config | HTTPX, python-dotenv |
+
 ## Architecture
 
 ```mermaid
